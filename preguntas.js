@@ -1,0 +1,47 @@
+const raw = {
+'Señales':[
+['¿Qué exige una señal STOP?','Detenerse completamente','Reducir sin detenerse','Tocar el claxon','La detención es obligatoria aunque no se aproxime nadie.'],
+['¿Qué indica un semáforo rojo fijo?','Detención','Paso libre','Solo precaución','No se debe rebasar la línea de detención.'],
+['¿Qué indica un semáforo amarillo intermitente?','Extremar la precaución','Prioridad absoluta','Prohibición de circular','Hay que respetar las demás señales y reglas de prioridad.'],
+['¿Qué señal prevalece ante una contradicción?','Orden de un agente','Marca vial','Semáforo','Las órdenes de los agentes tienen prioridad.'],
+['¿Qué significa una línea longitudinal continua?','En general no se debe atravesar','Se puede adelantar siempre','Estacionamiento permitido','La línea continua restringe su cruce, salvo excepciones reglamentarias.'],
+['¿Qué indica una señal triangular con borde rojo normalmente?','Advertencia de peligro','Obligación','Fin de prohibición','Su forma advierte de un peligro próximo.'],
+['¿Qué indica una señal circular azul normalmente?','Obligación','Peligro','Prohibición','El fondo azul circular suele indicar una obligación.'],
+['Ante un ceda el paso, ¿hay que detenerse siempre?','No, solo si es necesario','Sí, siempre','Nunca','Debe cederse la prioridad; se detiene si hace falta.'],
+['¿Qué indica una luz verde si la intersección está bloqueada?','No entrar si se puede quedar bloqueado','Entrar siempre','Acelerar','No se debe obstaculizar la circulación transversal.'],
+['¿Qué indica una señal de entrada prohibida?','No entrar por ese acceso','No estacionar','Fin de autopista','Prohíbe el acceso en el sentido indicado.']],
+'Circulación':[
+['En una glorieta sin señalización especial, ¿quién tiene prioridad?','Quien ya circula dentro','Quien entra','El vehículo mayor','Los vehículos que circulan por la glorieta tienen prioridad.'],
+['¿Cuándo se debe señalizar un cambio de carril?','Antes de efectuarlo','Después','Solo de noche','La señal debe anticipar la maniobra y no concede prioridad.'],
+['¿Qué distancia se debe mantener respecto al vehículo precedente?','La suficiente para detenerse sin colisionar','Siempre un metro','Ninguna en ciudad','Debe adaptarse a velocidad, adherencia y reacción.'],
+['¿Qué hacer ante un paso de peatones con personas cruzando?','Ceder el paso','Acelerar','Usar el claxon para que se aparten','Los peatones tienen prioridad en el paso.'],
+['¿Por qué lado se adelanta como regla general?','Por la izquierda','Por la derecha','Por el arcén','El adelantamiento se realiza normalmente por la izquierda.'],
+['¿Se puede circular marcha atrás como maniobra habitual?','No','Sí, siempre','Solo en autopista','Se reserva a supuestos y maniobras permitidas.'],
+['Antes de abrir la puerta del coche, ¿qué hacer?','Comprobar que no se crea peligro','Abrir rápidamente','Encender las largas','Hay que evitar poner en riesgo a otros usuarios.'],
+['¿Qué hacer si un vehículo de emergencia pide paso?','Facilitarle el paso con seguridad','Competir con él','Frenar bruscamente siempre','Hay que facilitar su circulación sin provocar riesgos.'],
+['¿Qué hacer al incorporarse a una vía?','Ceder el paso a quienes circulan por ella','Entrar sin mirar','Obligar a otros a frenar','La incorporación debe realizarse sin peligro.'],
+['¿Es suficiente el intermitente para tener prioridad?','No','Sí','Solo en carretera','Señalizar no otorga prioridad.']],
+'Seguridad vial':[
+['¿Qué efecto tiene la fatiga?','Aumenta el tiempo de reacción','Mejora los reflejos','Elimina distracciones','La fatiga reduce la atención y capacidad de respuesta.'],
+['¿Qué hacer si aparece sueño al volante?','Parar en lugar seguro y descansar','Subir la música y continuar','Acelerar','El descanso es la medida eficaz contra la somnolencia.'],
+['¿Cuál es la opción más segura respecto al alcohol?','No beber antes de conducir','Beber café después','Beber solo cerveza','El alcohol deteriora las capacidades incluso en cantidades pequeñas.'],
+['¿Qué efecto tiene mirar el móvil al conducir?','Aumenta el riesgo de accidente','Mejora la atención','No afecta a baja velocidad','Aparta la atención visual y mental de la conducción.'],
+['¿Cómo influye la lluvia en la frenada?','Puede aumentar la distancia de frenado','Siempre la reduce','No influye','La menor adherencia dificulta detener el vehículo.'],
+['¿Qué hacer con niebla densa?','Reducir velocidad y aumentar distancia','Seguir las luces del de delante muy cerca','Acelerar','La visibilidad reducida exige anticipación.'],
+['¿Para qué sirve el cinturón?','Reducir lesiones en una colisión','Evitar cualquier accidente','Sustituir el airbag','Retiene al ocupante y reduce el riesgo de lesiones.'],
+['¿Cómo debe ajustarse el reposacabezas?','Cerca de la cabeza y a altura adecuada','A la altura del cuello','Lo más bajo posible','Ayuda a reducir lesiones cervicales.'],
+['¿Qué hacer ante deslumbramiento?','Reducir velocidad con seguridad','Cerrar los ojos','Mirar directamente a la luz','Hay que mantener el control y adaptar la velocidad.'],
+['¿Qué aumenta al incrementar la velocidad?','La distancia de detención','La capacidad de reacción','La adherencia siempre','Se recorre más distancia durante la reacción y la frenada.']],
+'Vehículo y emergencias':[
+['¿Para qué sirve el ABS?','Evitar el bloqueo de ruedas al frenar','Eliminar toda distancia de frenado','Aumentar potencia','Ayuda a mantener el control direccional durante la frenada.'],
+['¿Cuándo comprobar la presión de neumáticos preferentemente?','En frío','Tras un viaje largo','Solo cuando pinchan','La presión recomendada se comprueba normalmente en frío.'],
+['¿Qué indica un testigo rojo de presión de aceite?','Posible problema grave de lubricación','Depósito lleno','Luces encendidas','Hay que detenerse con seguridad y consultar el manual.'],
+['¿Qué significa PAS en primeros auxilios?','Proteger, avisar, socorrer','Parar, acelerar, salir','Prevenir, aparcar, señalizar','Es el orden básico de actuación ante un siniestro.'],
+['¿Cuál es el número general de emergencias en España?','112','060','010','El 112 coordina la atención de emergencias.'],
+['¿Se debe mover a un herido sin necesidad?','No, salvo peligro inmediato u otras indicaciones justificadas','Sí, siempre','Solo si está consciente','Moverlo puede agravar lesiones; sigue indicaciones de emergencias.'],
+['¿Qué hacer si el motor se sobrecalienta?','Detenerse con seguridad y consultar el manual','Abrir inmediatamente el tapón caliente','Acelerar','El refrigerante caliente puede causar quemaduras graves.'],
+['¿Qué favorece una conducción eficiente?','Anticipar y evitar aceleraciones bruscas','Frenar tarde siempre','Mantener el motor acelerado al parar','La suavidad reduce consumo y desgaste.'],
+['¿Qué efecto tienen los neumáticos desgastados?','Menor adherencia, especialmente en mojado','Mayor seguridad','Ninguno','El dibujo ayuda a evacuar agua.'],
+['¿Cómo transportar objetos pesados?','Bien sujetos y colocados de forma segura','Sueltos en los asientos','Sobre el salpicadero','La carga suelta puede convertirse en un proyectil.']]
+};
+const questions=Object.entries(raw).flatMap(([topic,rows])=>rows.map((r,i)=>({id:topic+'-'+i,topic,q:r[0],options:r.slice(1,4),correct:r[1],why:r[4]})));
